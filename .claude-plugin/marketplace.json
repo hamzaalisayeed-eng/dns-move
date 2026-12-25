@@ -1,0 +1,12 @@
+{
+  "name": "dns-move",
+  "description": "Checks a move of DNS from one provider to another.",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "plugins": [
+    {
+      "name": "dns-move",
+      "source": "./",
+      "description": "Checks a DNS provider move: lints and compares zone files, verifies the new name servers, and plans the cutover. Never changes DNS."
+    }
+  ]
+}

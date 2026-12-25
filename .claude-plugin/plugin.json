@@ -1,0 +1,10 @@
+{
+  "name": "dns-move",
+  "description": "Checks a DNS provider move: lints and compares zone files, verifies the new name servers, and plans the cutover. Never changes DNS.",
+  "version": "1.0.0",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/dns-move",
+  "repository": "https://github.com/hamzaalisayeed-eng/dns-move",
+  "license": "MIT",
+  "keywords": ["dns", "zone-file", "migration", "nameserver", "dnssec", "spf", "dkim"]
+}
